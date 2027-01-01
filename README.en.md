@@ -4,7 +4,7 @@
 
 An unofficial, native-resource localization toolkit for the Windows Steam release of Magicka 2. No injected DLLs, executable changes, saves, or proprietary game files are included.
 
-**Current public status:** the toolkit is complete; an independently authored translation catalog is being prepared. The existing private catalog includes previously translated material whose redistribution permission is not confirmed, so it is not shipped here. Supply a local translation JSON you are authorized to use.
+**v1.0.0:** 2,751 independently translated Simplified Chinese entries are bundled. The native patch is generated locally from a legitimate installation; no legacy third-party catalog or game files are distributed.
 
 ## Features
 
@@ -22,8 +22,10 @@ Windows Steam app 238370, build 3982521, Python 3.11 or later. Close the game, k
 git clone https://github.com/Kamisato-Yuna/Magicka2-ZH-Patch.git
 cd Magicka2-ZH-Patch
 python -m pip install .
-magicka2-zh apply --translation "C:\Path\To\zh-CN.local.json" --font "C:\Path\To\NotoSerifSC-VF.ttf"
+magicka2-zh apply --font "C:\Path\To\NotoSerifSC-VF.ttf"
 ```
+
+You can also install the Python wheel from [Releases](https://github.com/Kamisato-Yuna/Magicka2-ZH-Patch/releases). The complete independent catalog is used by default; `--translation` accepts an authorized custom catalog.
 
 Use `--game "<Steam game folder>"` before the subcommand if autodetection fails. `build` creates a staged patch without modifying game files; `install` applies it. `restore` restores the exact stock bundles. Default local state: `%LOCALAPPDATA%\Magicka2-ZH-Patch`.
 
@@ -33,4 +35,4 @@ For contributor workflows and catalog format, see [docs/TRANSLATING.md](docs/TRA
 
 ## License
 
-MIT applies to original tooling code and documentation only. Game rights remain with their respective owners. This is an unofficial, noncommercial fan project, not endorsed by the developer or publisher. See [NOTICE.md](NOTICE.md).
+MIT applies to original tooling code and documentation only; independently authored translation contributions use [CC BY-NC 4.0](LICENSE-TRANSLATIONS.md), only to the extent the new expression is licensable. Game rights remain with their respective owners. This is an unofficial, noncommercial fan project, not endorsed by the developer or publisher. See [NOTICE.md](NOTICE.md).

@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.0 — full independent localization
+
+- Bundle all 2,751 independently translated entries; no existing third-party catalog.
+- Default to the built-in catalog while retaining the optional local catalog override.
+- Validate exact source IDs, native formatting controls and local resource round-trip.
+- Publish the standalone tooling package without game assets or font files.
+- Document the distinct translation license and original game rights.
+
 ## 0.1.0 — public toolkit
 
 - Native game resource parsing, reconstruction, and hash-locked support for Steam build 3982521.

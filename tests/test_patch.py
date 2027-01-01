@@ -96,7 +96,10 @@ class InstallerTests(unittest.TestCase):
         original_copy = m.atomic_copy
 
         def copy(s, t):
-            if t == self.game / "data" / "b" and s == self.stage / "b":
+            if (
+                t.resolve() == (self.game / "data" / "b").resolve()
+                and s.resolve() == (self.stage / "b").resolve()
+            ):
                 raise OSError("synthetic failure")
             original_copy(s, t)
 
