@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "magicka2-zh-patch"
+version = "0.1.0"
+description = "Native simplified Chinese localization toolkit for Steam Magicka 2"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+dependencies = ["Pillow>=10.4,<14", "fonttools>=4.50,<5"]
+
+[project.scripts]
+magicka2-zh = "magicka2_zh.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["magicka2_zh*"]
+
+[tool.setuptools.package-data]
+magicka2_zh = ["translations/*.json"]
